@@ -166,7 +166,58 @@ namespace SocialMedia.Api.Controllers
 
             return Ok(response);
         }
+        //------------------------
+        [HttpGet("dapper/2")]
+        public async Task<IActionResult> GetComentarioUsuarioMayorAsync()
+        {
+            var posts = await _postService.GetComentarioUsuarioMayorAsync();
 
+
+            var response = new ApiResponse<IEnumerable<ComentarioUsuarioMayor>>(posts);
+
+            return Ok(response);
+        }
+        [HttpGet("dapper/3")]
+        public async Task<IActionResult> GetCrecimientoComentariosMensualAsync()
+        {
+            var posts = await _postService.GetCrecimientoComentariosMensualAsync();
+
+
+            var response = new ApiResponse<IEnumerable<CrecimientoComentariosMensual>>(posts);
+
+            return Ok(response);
+        }
+        [HttpGet("dapper/4")]
+        public async Task<IActionResult> GetPostComentariosMenoresAsync()
+        {
+            var posts = await _postService.GetPostComentariosMenoresAsync();
+
+
+            var response = new ApiResponse<IEnumerable<PostComentariosMenores>>(posts);
+
+            return Ok(response);
+        }
+        [HttpGet("dapper/5")]
+        public async Task<IActionResult> GetPostSinComentarioActivoAsync()
+        {
+            var posts = await _postService.GetPostSinComentarioActivoAsync();
+
+
+            var response = new ApiResponse<IEnumerable<PostSinComentarioActivo>>(posts);
+
+            return Ok(response);
+        }
+        [HttpGet("dapper/6")]
+        public async Task<IActionResult> GetUsuarioComentarioPropioAsync()
+        {
+            var posts = await _postService.GetUsuarioComentarioPropioAsync();
+
+
+            var response = new ApiResponse<IEnumerable<UsuarioComentarioPropio>>(posts);
+
+            return Ok(response);
+        }
+        //-------------------------------------------------------
         [HttpGet("dto/mapper/{id}")]
         public async Task<IActionResult> GetPostsDtoMapperId(int id)
         {

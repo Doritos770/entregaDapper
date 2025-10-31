@@ -57,7 +57,78 @@ namespace SocialMedia.Infrastructure.Repositories
                 throw new Exception(err.Message);
             }
         }
+        //1
+        public async Task<IEnumerable<ComentarioUsuarioMayor>> GetComentarioUsuarioMayorAsync()
+        {
+            try
+            {
+                var sql = PostQueries.UsuariosComentariosPropiosPosts;
 
+                return await _dapper.QueryAsync<ComentarioUsuarioMayor>(sql);
+            }
+            catch (Exception err)
+            {
+                throw new Exception(err.Message);
+            }
+        }
+        //2
+        public async Task<IEnumerable<CrecimientoComentariosMensual>> GetCrecimientoComentariosMensualAsync()
+        {
+            try
+            {
+                var sql = PostQueries.UsuariosSinComentarios;
+
+                return await _dapper.QueryAsync<CrecimientoComentariosMensual>(sql);
+            }
+            catch (Exception err)
+            {
+                throw new Exception(err.Message);
+            }
+        }
+
+
+        //3
+        public async Task<IEnumerable<PostComentariosMenores>> GetPostComentariosMenoresAsync()
+        {
+            try
+            {
+                var sql = PostQueries.PostsComentariosMenoresEdad;
+
+                return await _dapper.QueryAsync<PostComentariosMenores>(sql);
+            }
+            catch (Exception err)
+            {
+                throw new Exception(err.Message);
+            }
+        }
+
+        public  async Task<IEnumerable<PostSinComentarioActivo>> GetPostSinComentarioActivoAsync()
+        {
+            try
+            {
+                var sql = PostQueries.UsuariosSinComentarios;
+
+                return await _dapper.QueryAsync<PostSinComentarioActivo>(sql);
+            }
+            catch (Exception err)
+            {
+                throw new Exception(err.Message);
+            }
+        }
+
+        public async Task<IEnumerable<UsuarioComentarioPropio>> GetUsuarioComentarioPropioAsync()
+        {
+            try
+            {
+                var sql = PostQueries.UsuariosSinComentarios;
+
+                return await _dapper.QueryAsync<UsuarioComentarioPropio>(sql);
+            }
+            catch (Exception err)
+            {
+                throw new Exception(err.Message);
+            }
+        }
         //public async Task<Post> GetPostAsync(int id)
         //{
         //    var post = await _context.Posts.FirstOrDefaultAsync(

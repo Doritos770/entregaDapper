@@ -1,0 +1,14 @@
+Implementación en  
+IPostRepository
+PostRepository
+IPostService
+PostService
+PostQueries
+PostController
+
+como llamar 
+https://localhost:7050/api/dapper/2
+https://localhost:7050/api/dapper/3
+https://localhost:7050/api/dapper/4
+https://localhost:7050/api/dapper/5
+https://localhost:7050/api/dapper/6

@@ -14,9 +14,17 @@ namespace SocialMedia.Core.Interfaces
         Task<IEnumerable<Post>> GetAllPostAsync(PostQueryFilter postQueryFilter);
         Task<IEnumerable<Post>> GetAllPostDapperAsync();
         Task<IEnumerable<PostComentariosUsersResponse>> GetPostCommentUserAsync();
+
         Task<Post> GetPostAsync(int id);
         Task InsertPostAsync(Post post);
         Task UpdatePostAsync(Post post);
         Task DeletePostAsync(int id);
+        //-----------------------------------------
+        Task<IEnumerable<ComentarioUsuarioMayor>> GetComentarioUsuarioMayorAsync();
+        Task<IEnumerable<CrecimientoComentariosMensual>> GetCrecimientoComentariosMensualAsync();
+        Task<IEnumerable<PostComentariosMenores>> GetPostComentariosMenoresAsync();
+        Task<IEnumerable<PostSinComentarioActivo>> GetPostSinComentarioActivoAsync();
+        Task<IEnumerable<UsuarioComentarioPropio>> GetUsuarioComentarioPropioAsync();
+
     }
 }
